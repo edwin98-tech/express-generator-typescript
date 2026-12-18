@@ -9,10 +9,9 @@ import app from '#src/server.ts';
 //                                   EXEC                                    //
 // ========================================================================= //
 
-let agent: TestAgent<Test>;
+const agent: TestAgent<Test> = supertest.agent(app);
 
 before(async () => {
-  agent = supertest.agent(app);
   await MockOrm.cleanDb();
 });
 
