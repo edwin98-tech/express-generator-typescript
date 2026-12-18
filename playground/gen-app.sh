@@ -59,7 +59,7 @@ run_check typecheck npm run typecheck
 # ================================== Report ================================= #
 
 echo
-if [ "${#FAILED[@]}" -eq 0 ]; then
+if [[ "${#FAILED[@]}" -eq 0 ]]; then
   echo "All checks passed."
   exit 0
 else
